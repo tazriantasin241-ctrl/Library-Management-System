@@ -1,0 +1,6 @@
+library.dat
+library
+*.exe
+*.o
+.vscode/
+.dist/
